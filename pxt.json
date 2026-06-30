@@ -1,0 +1,15 @@
+{
+    "name": "ledai",
+    "version": "0.0.1",
+    "description": "Ledų žaidimo pagalbiniai blokai (ragelis ir kamuoliukai)",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "custom.ts",
+        "README.md"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ]
+}
